@@ -1,0 +1,240 @@
+{
+ "id": "w157",
+ "repo": "godatennoshinkan",
+ "repository": "https://github.com/boku-kai/godatennoshinkan",
+ "title": "後宇多天皇宸翰",
+ "writer": "後宇多天皇",
+ "script": "行書・楷書",
+ "era": "鎌倉",
+ "country": "日本",
+ "license": {
+  "images": "CC0 1.0",
+  "url": "https://creativecommons.org/publicdomain/zero/1.0/deed.ja",
+  "text": "CC0 1.0 (README・JSON)"
+ },
+ "images": [
+  {
+   "file": "images/01.jpg",
+   "thumb": "thumbs/01.jpg",
+   "source": "https://commons.wikimedia.org/wiki/File:Go-Uda_will.jpg",
+   "original": "https://upload.wikimedia.org/wikipedia/commons/8/82/Go-Uda_will.jpg",
+   "width": 600,
+   "height": 250,
+   "license": "Public domain",
+   "artist": "Go-Uda",
+   "credit": "Kyoto National Museum",
+   "description": "Will with Handprints by Emperor Go-Uda (後宇多天皇宸翰御手印遺告, Go-Uda-tennō shinkan gotein yuigō). Testament of Emperor Go-Uda with handprints. One scroll, ink on paper, 54.5 cm × 788.8 cm (21.5 in × 310.6 in). Located at Daikaku-ji, Kyoto, Japan. The item has been designated as National Treasure of Japan in",
+   "date": "Kamakura period, before 1333"
+  },
+  {
+   "file": "images/02.jpg",
+   "thumb": "thumbs/02.jpg",
+   "source": "https://commons.wikimedia.org/wiki/File:Go-Uda_Daigoji_Letter.jpg",
+   "original": "https://upload.wikimedia.org/wikipedia/commons/f/fe/Go-Uda_Daigoji_Letter.jpg",
+   "width": 200,
+   "height": 90,
+   "license": "Public domain",
+   "artist": "Go-Uda",
+   "credit": "Daigo-ji",
+   "description": "Letter of the Emperor Go-Uda, Promotion of the precepts of the Daigo school (後宇多天皇宸翰当流紹隆教誡 Go-Uda-tennō shinkan tōryū shōryū kyōkai). Three letters in the emperor's own handwriting addressed to a monk of Hōon-in (報恩院), Daigo-ji, with the intention of unifying the Ono (小野) and Hirosawa (広沢) branches ",
+   "date": "Kamakura period, 1309"
+  },
+  {
+   "file": "images/03.jpg",
+   "thumb": "thumbs/03.jpg",
+   "source": "https://commons.wikimedia.org/wiki/File:Go-Uda_tenno_shinkan_Kobo_Daishi_den.jpg",
+   "original": "https://upload.wikimedia.org/wikipedia/commons/2/2f/Go-Uda_tenno_shinkan_Kobo_Daishi_den.jpg",
+   "width": 203,
+   "height": 120,
+   "license": "Public domain",
+   "artist": "Go-Uda",
+   "credit": "Daikakuji",
+   "description": "Go-Uda tennō shinkan Kōbō Daishi den (後宇多天皇宸翰弘法大師伝).",
+   "date": "1315"
+  }
+ ],
+ "books": [
+  {
+   "dir": "ndl/924027",
+   "title": "伝後宇多天皇宸翰八祖賛",
+   "year": 1923,
+   "source": "https://dl.ndl.go.jp/pid/924027",
+   "iiif": "https://dl.ndl.go.jp/api/iiif/924027/manifest.json",
+   "license": "保護期間満了 (国立国会図書館デジタルコレクション、インターネット公開)",
+   "credit": "国立国会図書館",
+   "frames": [
+    {
+     "file": "ndl/924027/images/002-1.jpg",
+     "thumb": "ndl/924027/thumbs/002-1.jpg",
+     "frame": 2,
+     "original": "https://dl.ndl.go.jp/api/iiif/924027/R0000002",
+     "width": 2039,
+     "height": 2759,
+     "rect": [
+      1031,
+      274,
+      830,
+      2257
+     ]
+    },
+    {
+     "file": "ndl/924027/images/002-2.jpg",
+     "thumb": "ndl/924027/thumbs/002-2.jpg",
+     "frame": 2,
+     "original": "https://dl.ndl.go.jp/api/iiif/924027/R0000002",
+     "width": 2039,
+     "height": 2759,
+     "rect": [
+      233,
+      274,
+      827,
+      2249
+     ]
+    },
+    {
+     "file": "ndl/924027/images/003-1.jpg",
+     "thumb": "ndl/924027/thumbs/003-1.jpg",
+     "frame": 3,
+     "original": "https://dl.ndl.go.jp/api/iiif/924027/R0000003",
+     "width": 2039,
+     "height": 2759,
+     "rect": [
+      1049,
+      271,
+      804,
+      2225
+     ]
+    },
+    {
+     "file": "ndl/924027/images/003-2.jpg",
+     "thumb": "ndl/924027/thumbs/003-2.jpg",
+     "frame": 3,
+     "original": "https://dl.ndl.go.jp/api/iiif/924027/R0000003",
+     "width": 2039,
+     "height": 2759,
+     "rect": [
+      251,
+      277,
+      813,
+      2252
+     ]
+    },
+    {
+     "file": "ndl/924027/images/004-1.jpg",
+     "thumb": "ndl/924027/thumbs/004-1.jpg",
+     "frame": 4,
+     "original": "https://dl.ndl.go.jp/api/iiif/924027/R0000004",
+     "width": 2039,
+     "height": 2759,
+     "rect": [
+      1095,
+      285,
+      778,
+      2217
+     ]
+    },
+    {
+     "file": "ndl/924027/images/004-2.jpg",
+     "thumb": "ndl/924027/thumbs/004-2.jpg",
+     "frame": 4,
+     "original": "https://dl.ndl.go.jp/api/iiif/924027/R0000004",
+     "width": 2039,
+     "height": 2759,
+     "rect": [
+      320,
+      277,
+      743,
+      2225
+     ]
+    },
+    {
+     "file": "ndl/924027/images/005-1.jpg",
+     "thumb": "ndl/924027/thumbs/005-1.jpg",
+     "frame": 5,
+     "original": "https://dl.ndl.go.jp/api/iiif/924027/R0000005",
+     "width": 2039,
+     "height": 2759,
+     "rect": [
+      1081,
+      297,
+      792,
+      2249
+     ]
+    },
+    {
+     "file": "ndl/924027/images/005-2.jpg",
+     "thumb": "ndl/924027/thumbs/005-2.jpg",
+     "frame": 5,
+     "original": "https://dl.ndl.go.jp/api/iiif/924027/R0000005",
+     "width": 2039,
+     "height": 2759,
+     "rect": [
+      277,
+      291,
+      786,
+      2255
+     ]
+    },
+    {
+     "file": "ndl/924027/images/006-1.jpg",
+     "thumb": "ndl/924027/thumbs/006-1.jpg",
+     "frame": 6,
+     "original": "https://dl.ndl.go.jp/api/iiif/924027/R0000006",
+     "width": 2039,
+     "height": 2759,
+     "rect": [
+      1069,
+      283,
+      801,
+      2255
+     ]
+    },
+    {
+     "file": "ndl/924027/images/006-2.jpg",
+     "thumb": "ndl/924027/thumbs/006-2.jpg",
+     "frame": 6,
+     "original": "https://dl.ndl.go.jp/api/iiif/924027/R0000006",
+     "width": 2039,
+     "height": 2759,
+     "rect": [
+      271,
+      262,
+      792,
+      2266
+     ]
+    },
+    {
+     "file": "ndl/924027/images/007.jpg",
+     "thumb": "ndl/924027/thumbs/007.jpg",
+     "frame": 7,
+     "original": "https://dl.ndl.go.jp/api/iiif/924027/R0000007",
+     "width": 2039,
+     "height": 2759,
+     "rect": [
+      1191,
+      253,
+      460,
+      2266
+     ]
+    }
+   ]
+  }
+ ],
+ "glyphs": {
+  "index": "glyphs/glyphs.json",
+  "count": 352,
+  "books": [
+   {
+    "book": "八祖賛 弘法大師の段 (1923 年の複製)",
+    "year": "1923",
+    "source": "https://dl.ndl.go.jp/pid/924027",
+    "holder": "国立国会図書館",
+    "count": 352,
+    "scripts": {
+     "楷書": 95,
+     "行書": 257
+    }
+   }
+  ]
+ }
+}
